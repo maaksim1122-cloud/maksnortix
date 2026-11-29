@@ -1,2 +1,2 @@
 4d25c476e54adaacba8957104b232fb8b2b6914094a6a82d03fc3f726ef23265  NortixTalkPlus-2.2.19.apk
-ca3d4e456afd43c72e9ce4e58ff6a919155983348fa619d64dc2d18873c2c799  nortix-talk-plus_2.2.1_all.deb
+3f5fb6e06ea852be660b939f37404e5d64c40a48ccbc1b307be2845a0774daa2  nortix-talk-plus_2.2.2_all.deb
