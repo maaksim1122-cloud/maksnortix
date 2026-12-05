@@ -19,7 +19,8 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","name":"MaksNortix company","url":"https://maksnortix.online/","email":"maksnortix@proton.me"},
 {"@type":"SoftwareApplication","name":"Nortix Talk","applicationCategory":"CommunicationApplication","operatingSystem":"Android","description":"Месенджер без номера телефону, з Tor і Mesh-зв'язком через Bluetooth та Wi-Fi Direct.","url":"https://maksnortix.online/","license":"https://www.gnu.org/licenses/gpl-3.0.html","codeRepository":"https://github.com/maaksim1122-cloud/nortix-talk","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
-{"@type":"SoftwareApplication","name":"Nortix Talk+","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows 7, Windows 10, Windows 11, Linux (Kali, Debian, Ubuntu, Arch)","softwareVersion":"3.0.11","description":"Зашифрований месенджер для Android, Windows і Linux з наскрізним шифруванням Double Ratchet та підключенням ПК через QR-код.","url":"https://maksnortix.online/#talk-plus","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+{"@type":"SoftwareApplication","name":"Nortix Talk+","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows 7, Windows 10, Windows 11, Linux (Kali, Debian, Ubuntu, Arch)","softwareVersion":"3.0.11","description":"Зашифрований месенджер для Android, Windows і Linux з наскрізним шифруванням Double Ratchet та підключенням ПК через QR-код.","url":"https://maksnortix.online/#talk-plus","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
+{"@type":"SoftwareApplication","name":"Nortix Browser","applicationCategory":"BrowserApplication","operatingSystem":"Android, Windows 10, Windows 11, Linux (Debian, Ubuntu, Kali, Mint)","softwareVersion":"3.4.5","description":"Приватний браузер без телеметрії з розширеним захистом від стеження, 24 мовами, перекладачем сторінок, вбудованим менеджером завантажень та офлайн-сейфом паролів.","url":"https://maksnortix.online/#browser","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
 ]}
 </script>
 <meta name="theme-color" content="#000000">
@@ -405,6 +406,60 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
             <a class="dl-sub" href="/downloads/SHA256SUMS.txt" download>SHA256SUMS.txt (APK 2.2.23 + Linux 2.3.2)</a>
             <a class="dl-sub" href="/downloads/SHA256SUMS.txt.asc" download>GPG .asc</a>
             <a class="dl-sub" href="/privacy.html">Політика конфіденційності</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj" id="browser" style="grid-template-columns:1fr;margin-top:64px">
+      <div class="rv">
+        <span class="tag">Приватний браузер · Android · Windows 10 / 11 · Linux</span>
+        <h3 style="font-size:2.4rem;margin-bottom:14px">Nortix Browser</h3>
+        <p>Швидкий приватний браузер без телеметрії та збору даних — зі строгим захистом від стеження, вбудованим перекладачем сторінок, менеджером завантажень та офлайн-сейфом паролів.</p>
+        <ul>
+          <li><strong>Розширений захист від стеження (ETP Strict):</strong> блокування трекерів, міжсайтових cookie, очищення посилань від <code>utm_*</code> / <code>fbclid</code> / <code>gclid</code> та режим «Тільки HTTPS»</li>
+          <li><strong>3 рівні безпеки та Приватний режим:</strong> Стандартний, Безпечніше (JS лише на HTTPS) і Найбезпечніший, таймер автовидалення історії та захист від скриншотів (<code>FLAG_SECURE</code>)</li>
+          <li><strong>24 мови інтерфейсу + перекладач сторінок:</strong> автовизначення мови за регіоном телефону при першому запуску та переклад будь-якої вебсторінки в 1 дотик на будь-яку з 24 мов</li>
+          <li><strong>Вбудоване вікно завантажень:</strong> прогрес скачування, фільтри, відкриття та керування завантаженими APK і файлами прямо всередині браузера</li>
+          <li><strong>Шифрування локальних даних:</strong> історія, закладки й завантаження шифруються через <code>AndroidKeyStore</code> (AES-256-GCM), а офлайн-сейф паролів захищений PBKDF2-HMAC-SHA256 (310 000 ітерацій)</li>
+          <li><strong>Зручне керування:</strong> оновлення сторінки протягуванням униз, перемикання вкладок свайпом по адресному рядку, панель зверху чи знизу, 8 пошукових систем та проксі SOCKS5 / HTTP</li>
+        </ul>
+
+        <div class="dl-grid">
+          <div class="dl-card">
+            <h4>Android <span>v3.4.5</span></h4>
+            <p>APK для Android 10+ (arm64-v8a) із підписом APK Signature Scheme v3, вбудованим вікном завантажень, перекладачем сторінок і 24 мовами.</p>
+            <div class="dl-item">
+              <a class="btn" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/NortixBrowser-3.4.5.apk" download>Завантажити APK</a>
+              <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/NortixBrowser-3.4.5.apk.asc" download>GPG .asc</a>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <h4>Windows <span>v3.0.1</span></h4>
+            <p>Інсталятор (.exe) для Windows 10 / 11 (64-bit) без потреби в правах адміністратора.</p>
+            <div class="dl-item">
+              <a class="btn" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/NortixBrowser-3.0.1-Windows-x64.exe" download>Windows 10 / 11 (.exe)</a>
+              <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/NortixBrowser-3.0.1-Windows-x64.exe.asc" download>GPG .asc</a>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <h4>Linux <span>v3.1.0</span></h4>
+            <p>Пакет <code>.deb</code> для Kali Linux, Debian, Ubuntu та Linux Mint.</p>
+            <div class="dl-item">
+              <a class="btn" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/nortix-browser_3.1.0_all.deb" download>Kali / Debian / Ubuntu (.deb)</a>
+              <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/nortix-browser_3.1.0_all.deb.asc" download>GPG .asc</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gpg-box">
+          <div>🔐 Перевірка цілісності Nortix Browser (GPG): <code>26D4 6EAF 7FB2 E5CC 36E1 5663 D9BE 8802 DF9D EF1C</code></div>
+          <div style="display:flex;gap:14px;flex-wrap:wrap">
+            <a class="dl-sub" href="/nortix-signing-key.asc" download>Публічний ключ (.asc)</a>
+            <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/SHA256SUMS.txt" download>SHA256SUMS.txt</a>
+            <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.5/SHA256SUMS.txt.asc" download>SHA256SUMS.txt.asc</a>
           </div>
         </div>
       </div>
