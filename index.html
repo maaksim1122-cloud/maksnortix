@@ -20,8 +20,8 @@
 {"@type":"Organization","name":"MaksNortix company","url":"https://maksnortix.online/","email":"maksnortix@proton.me"},
 {"@type":"SoftwareApplication","name":"Nortix Talk","applicationCategory":"CommunicationApplication","operatingSystem":"Android","description":"Месенджер без номера телефону, з Tor і Mesh-зв'язком через Bluetooth та Wi-Fi Direct.","url":"https://maksnortix.online/","license":"https://www.gnu.org/licenses/gpl-3.0.html","codeRepository":"https://github.com/maaksim1122-cloud/nortix-talk","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
 {"@type":"SoftwareApplication","name":"Nortix Talk+","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows 7, Windows 10, Windows 11, Linux (Kali, Debian, Ubuntu, Arch)","softwareVersion":"3.0.11","description":"Зашифрований месенджер для Android, Windows і Linux з наскрізним шифруванням Double Ratchet та підключенням ПК через QR-код.","url":"https://maksnortix.online/#talk-plus","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
-{"@type":"SoftwareApplication","name":"Nortix Browser","applicationCategory":"BrowserApplication","operatingSystem":"Android, Windows 10, Windows 11, Linux (Debian, Ubuntu, Kali, Mint)","softwareVersion":"3.4.7","description":"Приватний браузер без телеметрії з розширеним захистом від стеження, 24 мовами, перекладачем сторінок, вбудованим менеджером завантажень та офлайн-сейфом паролів.","url":"https://maksnortix.online/#browser","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
-{"@type":"SoftwareApplication","name":"Nortix Vault","applicationCategory":"SecurityApplication","operatingSystem":"Android, Windows 10, Windows 11, Linux (Debian, Ubuntu, Kali, Mint)","softwareVersion":"1.3.3","description":"100% офлайн менеджер паролів і 2FA автентифікатор без доступу до інтернету: AES-256-GCM + PBKDF2 310k, біометрія, автозаповнення, QR-сканер 2FA та офлайн-аудит 1M паролів.","url":"https://maksnortix.online/#vault","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+{"@type":"SoftwareApplication","name":"Nortix Browser","applicationCategory":"BrowserApplication","operatingSystem":"Android, Windows 7, Windows 10, Windows 11, Linux (Debian, Ubuntu, Kali, Mint)","softwareVersion":"3.4.7","description":"Приватний браузер без телеметрії з розширеним захистом від стеження, 24 мовами, перекладачем сторінок, вбудованим менеджером завантажень та офлайн-сейфом паролів.","url":"https://maksnortix.online/#browser","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}},
+{"@type":"SoftwareApplication","name":"Nortix Vault","applicationCategory":"SecurityApplication","operatingSystem":"Android, Windows 7, Windows 10, Windows 11, Linux (Debian, Ubuntu, Kali, Mint)","softwareVersion":"1.3.3","description":"100% офлайн менеджер паролів і 2FA автентифікатор без доступу до інтернету: AES-256-GCM + PBKDF2 310k, біометрія, автозаповнення, QR-сканер 2FA та офлайн-аудит 1M паролів.","url":"https://maksnortix.online/#vault","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
 ]}
 </script>
 <meta name="theme-color" content="#000000">
@@ -414,7 +414,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
     <div class="proj" id="browser" style="grid-template-columns:1fr;margin-top:64px">
       <div class="rv">
-        <span class="tag">Приватний браузер · Android · Windows 10 / 11 · Linux</span>
+        <span class="tag">Приватний браузер · Android · Windows 7 / 10 / 11 · Linux</span>
         <h3 style="font-size:2.4rem;margin-bottom:14px">Nortix Browser</h3>
         <p>Швидкий приватний браузер без телеметрії та збору даних — зі строгим захистом від стеження, вбудованим перекладачем сторінок, менеджером завантажень та офлайн-сейфом паролів.</p>
         <ul>
@@ -438,10 +438,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
           <div class="dl-card">
             <h4>Windows <span>v3.0.1</span></h4>
-            <p>Інсталятор (.exe) для Windows 10 / 11 (64-bit) без потреби в правах адміністратора.</p>
+            <p>Інсталятор (.exe) без потреби в правах адміністратора. Окрема збірка для Windows 7 / 8 (32 та 64 біт).</p>
             <div class="dl-item">
               <a class="btn" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.7/NortixBrowser-3.0.1-Windows-x64.exe" download>Windows 10 / 11 (.exe)</a>
               <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.7/NortixBrowser-3.0.1-Windows-x64.exe.asc" download>GPG .asc</a>
+            </div>
+            <div class="dl-item">
+              <a class="btn g" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.7/NortixBrowser-3.0.1-Windows-7-x86-x64.exe" download>Windows 7 / 8 (32+64 bit)</a>
+              <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/browser-v3.4.7/NortixBrowser-3.0.1-Windows-7-x86-x64.exe.asc" download>GPG .asc</a>
             </div>
           </div>
 
@@ -468,7 +472,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
     <div class="proj" id="vault" style="grid-template-columns:1fr;margin-top:64px">
       <div class="rv">
-        <span class="tag">Офлайн-менеджер паролів і 2FA · Android · Windows 10 / 11 · Linux</span>
+        <span class="tag">Офлайн-менеджер паролів і 2FA · Android · Windows 7 / 10 / 11 · Linux</span>
         <h3 style="font-size:2.4rem;margin-bottom:14px">Nortix Vault</h3>
         <p>100% офлайн сховище паролів і 2FA-автентифікатор без жодного доступу до інтернету. Усі логіни, картки, нотатки та одноразові коди TOTP зберігаються лише на вашому пристрої у зашифрованому файлі <code>.nxvault</code>.</p>
         <ul>
@@ -492,10 +496,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
           <div class="dl-card">
             <h4>Windows <span>v1.0.0</span></h4>
-            <p>Інсталятор (.exe) для Windows 10 / 11 (64-bit) — сумісний формат зашифрованого сховища <code>.nxvault</code>.</p>
+            <p>Інсталятор (.exe) — сумісний формат зашифрованого сховища <code>.nxvault</code>. Окрема збірка для Windows 7 / 8 (32 та 64 біт).</p>
             <div class="dl-item">
               <a class="btn" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/vault-v1.3.3/NortixVault-1.0.0-Windows-x64.exe" download>Windows 10 / 11 (.exe)</a>
               <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/vault-v1.3.3/NortixVault-1.0.0-Windows-x64.exe.asc" download>GPG .asc</a>
+            </div>
+            <div class="dl-item">
+              <a class="btn g" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/vault-v1.3.3/NortixVault-1.0.0-Windows-7-x86-x64.exe" download>Windows 7 / 8 (32+64 bit)</a>
+              <a class="dl-sub" href="https://github.com/maaksim1122-cloud/maksnortix/releases/download/vault-v1.3.3/NortixVault-1.0.0-Windows-7-x86-x64.exe.asc" download>GPG .asc</a>
             </div>
           </div>
 
