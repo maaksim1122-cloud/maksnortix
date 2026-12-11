@@ -41,4 +41,14 @@
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
   els.forEach(function(e,i){e.style.transitionDelay=(i%3)*80+'ms';io.observe(e)});
+
+  // Copy-to-clipboard buttons (crypto donation addresses)
+  [].slice.call(d.querySelectorAll('[data-copy]')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy'),old=b.textContent;
+      function done(){b.textContent='Скопійовано';setTimeout(function(){b.textContent=old},1400);}
+      function fallback(){try{var ta=d.createElement('textarea');ta.value=t;d.body.appendChild(ta);ta.select();d.execCommand('copy');d.body.removeChild(ta);done();}catch(e){}}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(fallback);}else{fallback();}
+    });
+  });
 })();

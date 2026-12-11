@@ -243,6 +243,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 #up.on{opacity:1;pointer-events:auto}#up:active{transform:scale(.92)}
 @media(max-width:860px){.proj,.cols{grid-template-columns:1fr}.cols>div:first-child{position:static}.hero{min-height:auto;padding-top:120px}.brand small{display:none}.dnav{display:none}#burger{display:grid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.phone,.map .l,.map .c,.mq div,.hero h1 mark{animation:none}.m{animation:none;opacity:1;transform:none}}
+.crypto-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0}
+.crypto-line b{min-width:118px}
+.crypto-line code{flex:1 1 260px;min-width:0;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.85rem;overflow:auto;white-space:nowrap}
+.crypto-line .copy{flex:0 0 auto}
 </style>
 </head>
 <body>
@@ -256,6 +260,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a href="#about">Про компанію</a>
       <a href="#country">Країна</a>
       <a href="#faq">FAQ</a>
+      <a href="#support">Підтримати</a>
     </nav>
     <button id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
   </div>
@@ -267,6 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <a href="#about">Відомості про компанію</a>
   <a href="#country">Країна заснування компанії</a>
   <a href="#faq">FAQ</a>
+  <a href="#support">Підтримати проєкт</a>
   <p>© MaksNortix corporation</p>
 </nav>
 
@@ -561,6 +567,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 </main>
+
+<section id="support" class="mint">
+  <div class="wrap">
+    <h2 class="rv">Підтримати <mark>проєкт</mark></h2>
+    <p class="rv">Nortix Talk+ — без реклами й стеження. Ваша підтримка оплачує сервер і розробку.</p>
+    <div class="cta rv" style="margin:14px 0 6px">
+      <a class="btn" href="https://send.monobank.ua/jar/924TAZjSTU" target="_blank" rel="noopener">Підтримати (Monobank)</a>
+    </div>
+    <div class="rv">
+      <h3>Криптовалюта</h3>
+      <div class="crypto-line"><b>TON</b><code>bc1pahyjzzezgwwzwjcav2j77ygttsgljeq2rush4je7xc6h9vkpht4qs9dkrm</code><button class="btn g copy" type="button" data-copy="bc1pahyjzzezgwwzwjcav2j77ygttsgljeq2rush4je7xc6h9vkpht4qs9dkrm">Копіювати</button></div>
+      <div class="crypto-line"><b>Monero (XMR)</b><code>4311RvMU8x8iewo2aNB1rJLnu6QWnom1AiukD4BCN7Na7a5qxEPkShWRXwnpShgo9xPVtxtz3wqPbCZ2uxgZVDHkSf2FQuC</code><button class="btn g copy" type="button" data-copy="4311RvMU8x8iewo2aNB1rJLnu6QWnom1AiukD4BCN7Na7a5qxEPkShWRXwnpShgo9xPVtxtz3wqPbCZ2uxgZVDHkSf2FQuC">Копіювати</button></div>
+    </div>
+  </div>
+</section>
 
 <footer><div class="wrap"><span>© MaksNortix corporation</span><span>Україна</span></div></footer>
 <button id="up" type="button" aria-label="Нагору">↑</button>
